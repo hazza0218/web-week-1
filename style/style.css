@@ -3,16 +3,102 @@
     font-family: Arial, Helvetica, sans-serif;
     color: red;
     background-color: aqua;
-    font-size: 20px;
     font-style: italic;
     font-weight: 500;
     text-transform: capitalize;
     letter-spacing: 1px;
     word-spacing: 5px;
     line-height: 50px;
-    
    
-   
+}
+
+table
+{
+text-align: center;
+background-color: white;
+}
+
+ul 
+{
+   padding: 30px;
+   display: flex;
+}
+
+img
+{
+border-radius: 20px;
+}
+
+/*flag task */
+
+.Germany-Flag {
+    margin-top: 100px;
+    margin-left: 500px;
+}
+.Germany-black-stripe{
+    width: 1000px;
+    height: 250px;
+    background-color: black;
+}
+.Germany-red-stripe{
+    width: 1000px;
+    height: 250px;
+    background-color: red;
+}
+.Germany-yellow-stripe{
+    width: 1000px;
+    height: 250px;
+    background-color: yellow;
+}
 
 
+
+.France-flag {
+    display: inline-flex;
+    margin-top: 100px;
+    margin-left: 500px;
+}
+.france-blue-stripe{
+    width: 300px;
+    height: 750px;
+    background-color: blue;
+}
+.france-white-stripe{
+    width: 300px;
+    height: 750px;
+    background-color: white;
+}
+.france-red-stripe{
+    width: 300px;
+    height: 750px;
+    background-color: red;
+}
+
+.England-Flag {
+    display: inline-block;
+     margin-top: 100px;
+    margin-left: 500px;
+}
+.England-Top {
+    display: inline-flex;
+}
+.England-White-stripe {
+    width: 200px;
+    height: 150px;
+    background-color: white;
+}
+.England-Red-stripe {
+    width: 50px;
+    height: 150px;
+    background-color: red;
+}
+
+.England-Red-stripe2 {
+    width: 450px;
+    height: 50px;
+    background-color: red;
+}
+.England-White-stripe3 {
+    width: 450px;
+    background-color: white;
 }
